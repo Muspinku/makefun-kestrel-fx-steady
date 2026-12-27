@@ -33,6 +33,8 @@ UNIVERSE = {
     "USD-CAD.MASSIVE_FX": ("USDCAD=X", False),
     "USD-CHF.MASSIVE_FX": ("USDCHF=X", False),
 }
+# Gross cap 65%: backtest scale ~3x base was the MPPM sweet spot;
+# larger scale degraded MPPM (variance penalty, gamma=10).
 MAX_GROSS, MAX_PER, SLICE = 0.65, 0.27, 6000.0
 THRESHOLD, DEADBAND = 1.0, 0.035
 
